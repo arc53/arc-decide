@@ -28,12 +28,12 @@ try {
   console.log('Browser', browser.browser()?.version(), process.platform, process.arch)
   for (const mode of ['auto', 'wasm']) {
     await page.goto(base + '?runtime=' + mode)
-    await page.getByLabel('Example', { exact: true }).waitFor()
+    await page.getByRole('button', { name: 'Run decision' }).waitFor()
     const warmup = await run()
     console.log(mode, 'first inference', warmup.runtime, warmup.latency_ms)
     if (mode === 'wasm') assert.equal(warmup.runtime, 'WASM')
-    for (const [index, { case: task, result }] of records.entries()) {
-      await page.getByLabel('Example', { exact: true }).selectOption(String(index))
+    for (const { case: task, result } of records) {
+      await page.getByRole('button', { name: task.title, exact: true }).click()
       if (task.title === 'Custom decision') {
         await page.getByLabel('Input text').fill(task.text)
         await page.getByLabel('Decision question').fill(task.question)
