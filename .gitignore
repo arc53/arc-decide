@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.reference/
+.venv/
+.env*
+.DS_Store
+__pycache__/
+test-results/
+playwright-report/
+*.tsbuildinfo
+:memory:*.ses

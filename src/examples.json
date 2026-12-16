@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Customer support",
+    "text": "I was charged twice for my subscription this month. Can you refund the extra payment?",
+    "question": "Which team should handle this request?",
+    "choices": ["Billing & payments", "Technical support", "Account access", "Sales inquiries"]
+  },
+  {
+    "title": "GitHub issue",
+    "text": "The app crashes when I upload a PNG larger than 5 MB. Reproduced on Chrome and Firefox.",
+    "question": "How should we label this GitHub issue?",
+    "choices": ["Bug report", "Feature request", "Documentation", "Question"]
+  },
+  {
+    "title": "Spam detection",
+    "text": "Congratulations! Your email won our exclusive prize draw. Claim your free voucher before midnight!",
+    "question": "What kind of email is this?",
+    "choices": ["Spam", "Legitimate email"]
+  },
+  {
+    "title": "Document relevance",
+    "text": "To rotate your API key, go to Settings, open API keys and click Rotate. Your previous key will expire after 24 hours.",
+    "question": "Does this document explain how to replace an API key?",
+    "choices": ["Relevant", "Irrelevant"]
+  },
+  {
+    "title": "Sentiment analysis",
+    "text": "The new inbox is a joy to use. I finally have all my projects in one place!",
+    "question": "What sentiment does this review express?",
+    "choices": ["Positive", "Neutral", "Negative"]
+  },
+  {
+    "title": "None of the above",
+    "text": "How long does it take sunlight to reach Earth?",
+    "question": "Which team should handle this request?",
+    "choices": ["Billing & payments", "Technical support", "Account access", "Sales inquiries"]
+  },
+  {
+    "title": "Custom decision",
+    "text": "",
+    "question": "",
+    "choices": ["", ""]
+  }
+]
